@@ -22,13 +22,13 @@
     "@biomejs/biome": "2.5.3",
     "@types/node": "^26.1.1",
     "@vitest/coverage-v8": "^4.1.10",
-    "fallow": "3.8.0",
-    "happy-dom": "20.11.1",
+    "fallow": "^4.0.0",
+    "happy-dom": "21.0.4",
     "knip": "6.29.0",
     "lefthook": "^2.1.10",
     "stylelint": "^18.3.0",
     "typescript": "^7.0.2",
     "vite": "^7.0.0",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   }
 }
